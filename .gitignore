@@ -1,0 +1,16 @@
+node_modules/
+
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+.vscode/
+
+.DS_Store
+Thumbs.db
+
