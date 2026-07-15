@@ -1,5 +1,5 @@
 import { faker } from '@faker-js/faker';
-import {AcessarLogin, PreencherEmail, PreencherSenha, ClicarLogin, VerificarLoginSucesso, VerificarCampoVazio, VerificarEmailInvalido, VerificarSenhaInvalida, ClicarCriarConta, VerificarRedirecionamentoCadastro} from '../support/PageObjects/login_PO';
+import {AcessarLogin, PreencherEmail, PreencherSenha, ClicarLogin, VerificarLoginSucesso, VerificarCampoVazio, VerificarEmailInvalido, VerificarSenhaInvalida, ClicarCriarConta, VerificarRedirecionamentoCadastro} from '../support/PageObjects/login';
 
 const telas = [
   { dispositivo: 'Desktop', largura: 1280, altura: 720 },

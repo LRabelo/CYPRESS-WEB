@@ -1,5 +1,5 @@
 import {faker} from '@faker-js/faker';
-import { AcessarCheckout, PreencherNome, PreencherSobrenome, PreencherEmpresa, PreencherEmail, SelecionarPais, SelecionarCidade, PreencherZipCode, PreencherEndereco, PreencherNotasAdicionais, ClicarSalvarEndereco, ClicarEmSalvar, VerificarSucessoCadastroEndereco, VerificarComportamentoCheckbox, TodosCamposVazios, NaoDeveAvancar, emailInvalido, ClicarMetodoPagamento, VerificarTextoMetodoPagamento, ClicarFinalizarCompra, VerificarFechamentoPedido, ApenasUmaOpcaoPagamento, NaoDeveFinalizarCompra} from '../support/PageObjects/checkout_PO';
+import { AcessarCheckout, PreencherNome, PreencherSobrenome, PreencherEmpresa, PreencherEmail, SelecionarPais, SelecionarCidade, PreencherZipCode, PreencherEndereco, PreencherNotasAdicionais, ClicarSalvarEndereco, ClicarEmSalvar, VerificarSucessoCadastroEndereco, VerificarComportamentoCheckbox, TodosCamposVazios, NaoDeveAvancar, emailInvalido, ClicarMetodoPagamento, VerificarTextoMetodoPagamento, ClicarFinalizarCompra, VerificarFechamentoPedido, ApenasUmaOpcaoPagamento, NaoDeveFinalizarCompra} from '../support/PageObjects/checkout';
 
   const telas = [
     { dispositivo: 'Desktop', largura: 1280, altura: 720 },
